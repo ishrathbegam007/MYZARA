@@ -1,0 +1,21 @@
+
+{
+  "short_name": "Zara AI",
+  "name": "Zara AI - Your Emotional Bestie",
+  "icons": [
+    {
+      "src": "https://img.icons8.com/fluency/144/heart-pendant.png",
+      "type": "image/png",
+      "sizes": "144x144"
+    },
+    {
+      "src": "https://img.icons8.com/fluency/512/heart-pendant.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#fff1f2",
+  "background_color": "#fff1f2"
+}
